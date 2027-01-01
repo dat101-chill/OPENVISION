@@ -1,0 +1,44 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+.vision-inference.lock
+.vscode/
+
+# Runtime data and generated evidence
+/backend/data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+/core/replay-*.json
+/core/chat-bench-*.json
+/benchmarks/**/live-broker-result.json
+/training/**/runs/
+
+# Model weights, vendored checkouts, and machine-local environments
+/models/
+/toolchains/
+/upstream/
+/lab/
+*.gguf
+*.safetensors
+*.onnx
+.venv/
+venv/
+
+# Build output and OS metadata
+target/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+.DS_Store
+Thumbs.db
