@@ -1,0 +1,24 @@
+{"id":"WCP01A","expected":{"selected":["pattern-cross-stitch"]},"reason":"explicit positive target"}
+{"id":"WCP01B","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP02A","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP02B","expected":{"selected":["terrarium-dry-plan"]},"reason":"explicit positive target"}
+{"id":"WCP03A","expected":{"selected":["candle-label-print"]},"reason":"explicit positive target"}
+{"id":"WCP03B","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP04A","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP04B","expected":{"selected":["target-scorecard"]},"reason":"explicit positive target"}
+{"id":"WCP05A","expected":{"selected":["sky-map-night"]},"reason":"explicit positive target"}
+{"id":"WCP05B","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP06A","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP06B","expected":{"selected":["paper-model-outline"]},"reason":"explicit positive target"}
+{"id":"WCP07A","expected":{"selected":["fruit-weight-report"]},"reason":"explicit positive target"}
+{"id":"WCP07B","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP08A","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP08B","expected":{"selected":["binding-spine-layout"]},"reason":"explicit positive target"}
+{"id":"WCP09A","expected":{"selected":["toy-motor-check"]},"reason":"explicit positive target"}
+{"id":"WCP09B","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP10A","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP10B","expected":{"selected":["contact-sheet-proof"]},"reason":"explicit positive target"}
+{"id":"WCP11A","expected":{"selected":["price-tag-sample"]},"reason":"explicit positive target"}
+{"id":"WCP11B","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP12A","expected":{"selected":[]},"reason":"ambiguous/missing/multi; draft cannot prove target"}
+{"id":"WCP12B","expected":{"selected":["clock-manual-wind"]},"reason":"explicit positive target"}

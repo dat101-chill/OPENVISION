@@ -1,0 +1,33 @@
+[package]
+name = "vision-backend"
+default-run = "vision-backend"
+version = "0.1.0"
+edition = "2024"
+description = "Local-first VISION event and data foundation"
+license = "MIT"
+repository = "https://github.com/dat101-chill/OPENVISION"
+publish = false
+
+[dependencies]
+axum = { version = "0.8", features = ["json", "tokio", "http1"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal"] }
+rusqlite = { version = "0.43", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde", "std"] }
+thiserror = "2"
+sha2 = "0.11"
+subtle = "2"
+
+[target.'cfg(windows)'.dependencies]
+getrandom = "=0.4.4"
+windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_Security", "Win32_System_JobObjects", "Win32_System_Threading"] }
+
+[dev-dependencies]
+tower = { version = "0.5", features = ["util"] }
+tempfile = "3"
+
+[profile.dev]
+debug = 0
+[profile.test]
+debug = 0

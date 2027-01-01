@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Evaluation and coaching code checks these fixtures byte for byte.
+*.jsonl -text !eol whitespace=cr-at-eol
