@@ -1,0 +1,34 @@
+{
+  "validation": "PASS",
+  "scope": "separate V2 paired curriculum; no v1/challenge fitting changes",
+  "splits": {
+    "train": {
+      "rows": 56,
+      "pairs": 28,
+      "labels": {
+        "reply": 12,
+        "select": 20,
+        "clarify": 12,
+        "deny": 12
+      },
+      "families": 28
+    },
+    "holdout": {
+      "rows": 28,
+      "pairs": 14,
+      "labels": {
+        "reply": 6,
+        "select": 10,
+        "clarify": 6,
+        "deny": 6
+      },
+      "families": 14
+    }
+  },
+  "hashes": {
+    "router_v2_train.jsonl": "45dc12a6e8409194e4374df804cc6cb30fe16b96fc1d73c710bab7c24095460b",
+    "router_v2_holdout.jsonl": "f2492adda2a9fe578be2f159ed65a2b8f6fb4d2c0812a74769c60014f751d6ac",
+    "router_v2_holdout_gold.jsonl": "e09257dd7e4894ee9feb7ebfe437ba39498a51afa2e61111c7024eddf13b3917",
+    "router_v2_sft_train.jsonl": "3f20a79002b03439dc21596db4d35f0141c0c92eda3ccf477c7c342956006e93"
+  }
+}

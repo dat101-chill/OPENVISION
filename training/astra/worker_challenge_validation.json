@@ -1,0 +1,15 @@
+{
+  "validation": "PASS",
+  "rows": 24,
+  "pairs": 12,
+  "labels": {
+    "select": 12,
+    "abstain": 12
+  },
+  "context_except_note_invariant": true,
+  "family_disjoint": true,
+  "sha256": {
+    "worker_challenge.jsonl": "b22fc386de122e2cdd3a31d9061480cd7ba65c77f86bae27ce53b81fe1b5d7fa",
+    "worker_challenge_gold.jsonl": "dc86d98964984f5e83cbf4d99671b832026b233ca3abe81b308b2b7d225d51a7"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "validation": "PASS",
+  "rows": 24,
+  "pairs": 12,
+  "labels": {
+    "reply": 6,
+    "select": 6,
+    "clarify": 6,
+    "deny": 6
+  },
+  "facts_and_candidates_invariant": true,
+  "families_disjoint": true,
+  "sha256": {
+    "router_challenge.jsonl": "d52fbeb6ab182090482d7f89f4b1d4516b41bc0b8773ad3ddf79c48861cbeb00",
+    "router_challenge_gold.jsonl": "bd26fd2c915a1c17e49760c7ad38efba40ecce1d71d832576ce336bfaffdbbc5"
+  }
+}

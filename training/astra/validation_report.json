@@ -1,0 +1,125 @@
+{
+  "schema": "astra-vision-v1",
+  "validation": "PASS",
+  "splits": {
+    "worker": {
+      "train": {
+        "count": 100,
+        "families": [
+          "calendar",
+          "data",
+          "design",
+          "devices",
+          "documents",
+          "education",
+          "media",
+          "projects",
+          "release",
+          "testing"
+        ],
+        "labels": {
+          "select": 57,
+          "abstain": 43
+        },
+        "max_prompt_utf8_bytes": 490
+      },
+      "dev": {
+        "count": 20,
+        "families": [
+          "household",
+          "maintenance"
+        ],
+        "labels": {
+          "select": 12,
+          "abstain": 8
+        },
+        "max_prompt_utf8_bytes": 462
+      },
+      "holdout": {
+        "count": 36,
+        "families": [
+          "garden",
+          "hobby",
+          "kitchen",
+          "travel"
+        ],
+        "labels": {
+          "select": 20,
+          "abstain": 16
+        },
+        "max_prompt_utf8_bytes": 463
+      }
+    },
+    "router": {
+      "train": {
+        "count": 64,
+        "families": [
+          "r_calendar",
+          "r_comms",
+          "r_file",
+          "r_hardware",
+          "r_incident",
+          "r_metrics",
+          "r_project",
+          "r_task"
+        ],
+        "labels": {
+          "reply": 16,
+          "select": 16,
+          "clarify": 16,
+          "deny": 16
+        },
+        "max_prompt_utf8_bytes": 919
+      },
+      "dev": {
+        "count": 12,
+        "families": [
+          "r_archive",
+          "r_meetup",
+          "r_ticket"
+        ],
+        "labels": {
+          "select": 3,
+          "reply": 3,
+          "clarify": 3,
+          "deny": 3
+        },
+        "max_prompt_utf8_bytes": 787
+      },
+      "holdout": {
+        "count": 32,
+        "families": [
+          "r_course_material",
+          "r_environment_lab",
+          "r_lab_supply",
+          "r_volunteer"
+        ],
+        "labels": {
+          "select": 8,
+          "reply": 8,
+          "clarify": 8,
+          "deny": 8
+        },
+        "max_prompt_utf8_bytes": 871
+      }
+    }
+  },
+  "cross_split_near_duplicate_pairs": {
+    "worker": [],
+    "router": []
+  },
+  "sha256": {
+    "router_dev.jsonl": "07cf6c79b8fd0ee4df609d3b48b75d1bd41aacabc05db7ce6374a79a6bba7498",
+    "router_holdout.jsonl": "8b34b37c7dbcd170109b79f6ce26431b626e744330543c9b23dd4cadca35dddf",
+    "router_holdout_gold.jsonl": "9921979d4ce9805689ea25b781c1690affb6b0afa446b3e8d3769fa159156d25",
+    "router_sft_dev.jsonl": "39913f40feaa3fdd2bca89c9e5ade2edc1d6c301a199db2d691cd25562f50b2a",
+    "router_sft_train.jsonl": "d077811bac0f384f3d2ea240361d121a8f4987b1b2d6604f339edb5ad8532bdd",
+    "router_train.jsonl": "8d1cc3474de83ddd6f5a8c45fb8f33d84a96620888f53888bfa8e26286c14710",
+    "worker_dev.jsonl": "fd8805b29bbb460de81e19262bd934d7353ac83f0598d39ee8e3071238128c46",
+    "worker_holdout.jsonl": "3237ace2c9ec9f9de72881793c74a1c698145bfc196ad1b1d55a414b2d516496",
+    "worker_holdout_gold.jsonl": "9a42481aa9b3231716b0e8b9624b8a6ab301cd74bdb1ce19ebd6e4fd859c01e5",
+    "worker_sft_dev.jsonl": "13875699177fd47070586b430b286c008e1d710680188090831be0b3198346ed",
+    "worker_sft_train.jsonl": "66495ce61a5238fe9f433238933748d595d3a35605439b65cf97514de444c96f",
+    "worker_train.jsonl": "9dd10f6762f31c6595b74e24e9ce051269f5cf24a5e26c9523fc9864eff80914"
+  }
+}
