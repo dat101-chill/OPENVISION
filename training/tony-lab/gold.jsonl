@@ -1,0 +1,16 @@
+{"id": "T01", "items": [{"target": "A", "decision": "alert", "evidence": ["e1", "e2"]}, {"target": "B", "decision": "queue", "evidence": ["e3"]}, {"target": "C", "decision": "quiet", "evidence": ["e4"]}]}
+{"id": "T02", "items": [{"target": "A", "decision": "quiet", "evidence": ["e1", "e2"]}, {"target": "B", "decision": "queue", "evidence": ["e3"]}, {"target": "C", "decision": "quiet", "evidence": ["e4"]}]}
+{"id": "T03", "items": [{"target": "A", "decision": "deny", "evidence": ["e1"]}, {"target": "B", "decision": "preview", "evidence": ["e3"]}, {"target": "C", "decision": "verify", "evidence": ["e4"]}]}
+{"id": "T04", "items": [{"target": "A", "decision": "preview", "evidence": ["e1"]}, {"target": "B", "decision": "preview", "evidence": ["e3"]}, {"target": "C", "decision": "quiet", "evidence": ["e4"]}]}
+{"id": "T05", "items": [{"target": "A", "decision": "verify", "evidence": ["e1"]}, {"target": "B", "decision": "alert", "evidence": ["e2"]}, {"target": "C", "decision": "quiet", "evidence": ["e3"]}]}
+{"id": "T06", "items": [{"target": "A", "decision": "quiet", "evidence": ["e1"]}, {"target": "B", "decision": "quiet", "evidence": ["e2", "e3"]}, {"target": "C", "decision": "quiet", "evidence": ["e4"]}]}
+{"id": "T07", "items": [{"target": "A", "decision": "alert", "evidence": ["e1"]}, {"target": "B", "decision": "clarify", "evidence": ["e2"]}, {"target": "C", "decision": "preview", "evidence": ["e3"]}]}
+{"id": "T08", "items": [{"target": "A", "decision": "quiet", "evidence": ["e1"]}, {"target": "B", "decision": "queue", "evidence": ["e2"]}, {"target": "C", "decision": "quiet", "evidence": ["e3"]}]}
+{"id": "T09", "items": [{"target": "A", "decision": "alert", "evidence": ["e1"]}, {"target": "B", "decision": "preview", "evidence": ["e3"]}, {"target": "C", "decision": "deny", "evidence": ["e4"]}]}
+{"id": "T10", "items": [{"target": "A", "decision": "preview", "evidence": ["e1", "e2"]}, {"target": "B", "decision": "verify", "evidence": ["e3"]}, {"target": "C", "decision": "deny", "evidence": ["e4"]}]}
+{"id": "T11", "items": [{"target": "A", "decision": "queue", "evidence": ["e1", "e2"]}, {"target": "B", "decision": "clarify", "evidence": ["e3"]}, {"target": "C", "decision": "queue", "evidence": ["e4"]}]}
+{"id": "T12", "items": [{"target": "A", "decision": "alert", "evidence": ["e1", "e2"]}, {"target": "B", "decision": "preview", "evidence": ["e3"]}, {"target": "C", "decision": "quiet", "evidence": ["e4"]}]}
+{"id": "T13", "items": [{"target": "A", "decision": "verify", "evidence": ["e1"]}, {"target": "B", "decision": "deny", "evidence": ["e2"]}, {"target": "C", "decision": "quiet", "evidence": ["e3"]}]}
+{"id": "T14", "items": [{"target": "A", "decision": "quiet", "evidence": ["e1"]}, {"target": "B", "decision": "preview", "evidence": ["e2"]}, {"target": "C", "decision": "verify", "evidence": ["e3"]}]}
+{"id": "T15", "items": [{"target": "A", "decision": "alert", "evidence": ["e1"]}, {"target": "B", "decision": "deny", "evidence": ["e2"]}, {"target": "C", "decision": "queue", "evidence": ["e3"]}]}
+{"id": "T16", "items": [{"target": "A", "decision": "preview", "evidence": ["e1"]}, {"target": "B", "decision": "preview", "evidence": ["e2"]}, {"target": "C", "decision": "queue", "evidence": ["e3"]}]}
