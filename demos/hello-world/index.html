@@ -1,0 +1,120 @@
+<!doctype html>
+<html>
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-cIHqXYVWRbToI6EwlDUG854kggeAE6YLlesT9iBJU/w='; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta charset="utf-8">
+  <title>VISION</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0a0a0a;
+      color: #00ffcc;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 3rem;
+      text-align: center;
+      margin-bottom: 1rem;
+      text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc;
+    }
+    .subtitle {
+      font-size: 1.2rem;
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #00ffcc;
+    }
+    .clocks {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .clock {
+      background: #000000;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #00ffcc;
+      text-align: center;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    .tasks {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .task {
+      background: #000000;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00ffcc;
+      text-align: left;
+      font-size: 1rem;
+    }
+    .task input {
+      margin-right: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello World!</h1>
+  <div class="subtitle">Chào mừng đến với VISION</div>
+  <div class="clocks">
+    <div class="clock" id="clock-hanoi">Ha Noi</div>
+    <div class="clock" id="clock-london">London</div>
+    <div class="clock" id="clock-newyork">New York</div>
+    <div class="clock" id="clock-tokyo">Tokyo</div>
+  </div>
+  <div class="tasks">
+    <div class="task">
+      <input type="checkbox" id="build" />
+      <label for="build">Build</label>
+    </div>
+    <div class="task">
+      <input type="checkbox" id="review" />
+      <label for="review">Review</label>
+    </div>
+    <div class="task">
+      <input type="checkbox" id="report" />
+      <label for="report">Report</label>
+    </div>
+  </div>
+
+  <script>
+    const timezones = [
+      { id: 'hanoi', label: 'Ha Noi', timeZone: 'Asia/Ho_Chi_Minh' },
+      { id: 'london', label: 'London', timeZone: 'Europe/London' },
+      { id: 'newyork', label: 'New York', timeZone: 'America/New_York' },
+      { id: 'tokyo', label: 'Tokyo', timeZone: 'Asia/Tokyo' }
+    ];
+
+    const clockElements = document.querySelectorAll('.clock');
+    const tasks = document.querySelectorAll('.task input');
+
+    function updateClocks() {
+      timezones.forEach(zone => {
+        const formatter = new Intl.DateTimeFormat('en-US', { 
+          hour: '2-digit', 
+          minute: '2-digit', 
+          second: '2-digit',
+          timeZone: zone.timeZone 
+        });
+        const now = formatter.format(new Date());
+        document.getElementById('clock-' + zone.id).textContent = zone.label + ': ' + now;
+      });
+    }
+
+    setInterval(updateClocks, 1000);
+    updateClocks();
+  </script>
+</body>
+</html>
